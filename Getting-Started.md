@@ -1,34 +1,44 @@
-# Getting Started
+**Install it, then actually use the panel once.** About three minutes end to end.
 
-## Requirements
+## 1. Pick the right jar
 
-| Item | Requirement |
-|---|---|
-| Minecraft | 1.21.1 (Fabric / NeoForge builds) or 1.20.1 (Forge build) |
-| Fabric build | Fabric Loader 0.16.0+ and Fabric API |
-| NeoForge build | NeoForge 21.1+ |
-| Forge build | Forge 47+ (1.20.1) |
-| Java | 21+ for the 1.21.1 builds, 17 for the Forge 1.20.1 build |
-| OS | Windows x64 (the bundled Skija native is Windows x64 only) |
+Pick the AtomChat and AtomLib JARs for your Minecraft version and loader using the [compatibility table](https://github.com/NoWordz/AtomChat-Mod/blob/main/README_EN.md#compatibility). It lists the Java version, dependencies, and downloads for both the stable and preview releases.
 
-## Install
+The compatibility table describes main-branch builds. For the already published Fabric preview files, use the dependency versions declared in the JARs.
 
-1. Download the jar for your loader from [Releases](https://github.com/NoWordz/AtomChat-Mod/releases): `atomchat-Fabric-1.21.1-*.jar`, `atomchat-NeoForge-1.21.1-*.jar` or `atomchat-Forge-1.20.1-*.jar`. For Forge, use the jar **without** the `-slim` suffix.
-2. Drop it into `.minecraft/mods/` (or the instance's `mods/` folder).
-3. Optional: put the same jar into your server's `mods/` to enable server-side media hosting and avatar sync.
-4. Launch the game.
+## 2. Drop it into mods
 
-## Open the panel
+Put both JARs in your client's `mods/` folder. For a modpack, use that instance's own folder.
 
-- Press your chat key (default `T` or `/`): the vanilla chat screen is replaced by the AtomChat panel.
-- Press `Y` (default, rebindable under Controls → AtomChat) to open the panel directly and return to the page you were last on.
-- `Esc` closes the panel with its close animation.
+To enable optional server media hosting, profile sync or shared stickers and quick phrases, put AtomChat into the server's `mods/` folder. Fabric servers also need Fabric API. AtomLib is a client dependency. [Server Owner Guide](https://github.com/NoWordz/AtomChat-Mod/wiki/Server-Owner-Guide)
 
-## First steps
+## 3. Open the panel
 
-1. The top card is the shell header (page title, back arrow, clock). Below it sits the message list; at the bottom, the composer.
-2. Type and press Enter to send. When your draft wraps to a second line the composer grows; Up/Down move the caret between lines.
-3. Send an image in three ways: the image button (system file picker), drag a file into the window, or Ctrl+V after copying one. The upload inserts a CICode into your draft.
-4. Left-click a loaded image to open the full-size preview; close it with the X below the picture, a click on the dimmed backdrop, or Esc.
-5. Right-click a message for copy / quote / save / @ / whisper / teleport / block. Click an avatar for the player profile, double-click to poke, right-click for the avatar menu.
-6. The bottom tab bar (root pages) switches Chat / Profile / Settings.
+Once you are in a world:
+
+- press the **chat key** (default `T` or `/`) — AtomChat takes over the vanilla chat screen and puts you straight into public chat input;
+- or press **`Y`** (the default; change it under `Options → Controls → Key Binds → AtomChat`) — this opens the panel directly and restores the page you were on last.
+
+The panel looks like this: the public channel and the system clock on top, the message list in the middle, the input bar at the bottom, and three tabs below that — **Chat / Profile / Settings**.
+
+## 4. Try these five things first
+
+1. **Send a message:** type, hit enter. The input grows once your text passes one line, and the up/down arrows still move the caret between lines.
+2. **Send an image:** click the image button left of the input; or drag an image file straight into the game window; or copy an image and press `Ctrl+V`. All three upload first, then insert the image code into your draft, and you send it with enter once it looks right.
+3. **Use an emote:** click the emote button. The panel has three tabs — `Emoji` / `Kaomoji` / `Stickers`. A click inserts; stickers upload first and insert into the draft, then the panel closes.
+4. **Right-click a message:** copy it, or reply with a quote (the quote carries the original message's bubble). Image messages also get a "Save" entry that writes the original image to disk.
+5. **Click an avatar:** a single click opens the player's profile page; a second click within 300 ms is a QQ-style "nudge"; right-clicking the avatar opens a menu — mention, private chat, teleport, block.
+
+## 5. Make it look like yours
+
+Open **Settings** at the bottom of the panel.
+
+- Choose a theme, bubble shape or wallpaper in **Appearance & Interaction → Presets**. The custom wallpaper entry follows the wallpaper presets.
+- Adjust panel and card blur and opacity under **Surface**. Open **Layout** for panel size, the shortcut icon and the notification banner editor.
+- Under **Chat & Notifications → Messages → Chat HUD**, choose the message limit, timed dismissal or vanilla chat.
+
+## Next
+
+- Where images actually live, and why some of them go through an image host → [Media and Transfers](https://github.com/NoWordz/AtomChat-Mod/wiki/Media-and-Transfers)
+- How to add or remove emotes, and where server-offered ones come from → [Emotes](https://github.com/NoWordz/AtomChat-Mod/wiki/Emotes)
+- The panel will not open after installing / messages turned grey / a crash → [Troubleshooting](https://github.com/NoWordz/AtomChat-Mod/wiki/Troubleshooting)
