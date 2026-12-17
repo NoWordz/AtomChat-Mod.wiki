@@ -8,6 +8,7 @@
 - [服主手册](https://github.com/NoWordz/AtomChat-Mod/wiki/%E6%9C%8D%E4%B8%BB%E6%89%8B%E5%86%8C)
 - [常见问题排查](https://github.com/NoWordz/AtomChat-Mod/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5)
 - [开发者与构建](https://github.com/NoWordz/AtomChat-Mod/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E4%B8%8E%E6%9E%84%E5%BB%BA)
+- [附属开发与 Java API](https://github.com/NoWordz/AtomChat-Mod/wiki/附属开发)
 
 ---
 
@@ -21,6 +22,7 @@
 - [Server Owner Guide](https://github.com/NoWordz/AtomChat-Mod/wiki/Server-Owner-Guide)
 - [Troubleshooting](https://github.com/NoWordz/AtomChat-Mod/wiki/Troubleshooting)
 - [Developer and Build](https://github.com/NoWordz/AtomChat-Mod/wiki/Developer-and-Build)
+- [Java API and add-ons](https://github.com/NoWordz/AtomChat-Mod/wiki/Java-API)
 
 ---
 
